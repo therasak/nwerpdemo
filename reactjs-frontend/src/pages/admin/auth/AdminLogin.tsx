@@ -9,7 +9,7 @@ import {
 import { useSelector, useDispatch } from "react-redux";
 import { loginUser } from "../../../store/auth/authSlice";
 import type { RootState, AppDispatch } from "../../../store";
-import logoImage from "@assets/images/logoo.jpeg";
+import logoImage from "@assets/images/ilife.jpg";
 
 const LoginPage: React.FC = () => {
 
