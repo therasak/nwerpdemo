@@ -42,14 +42,14 @@ if (process.env.NODE_ENV === 'production') {
     cert: fs.readFileSync(__dirname + '/ssl.crt'),
   };
   // Start HTTPS server
-  const PORT = process.env.PORT || 3001;
+  const PORT = process.env.PORT || 5300;
   https.createServer(options, app).listen(PORT, () => {
     console.log(`HTTPS Server running on port ${PORT}`);
   });
 
 } else {
 
-  const PORT = process.env.PORT || 3001;
+  const PORT = process.env.PORT || 5300;
   app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
   });
