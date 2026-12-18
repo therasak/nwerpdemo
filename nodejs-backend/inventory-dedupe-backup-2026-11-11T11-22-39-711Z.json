@@ -1,0 +1,3215 @@
+[
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd070"
+    },
+    "productId": {
+      "$oid": "6a99112aa78af1ca4c7cf4e0"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611195"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "1173"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "1173"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b35"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611195"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611195"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "1173"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611195"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4ba059f6e82584ddd087"
+    },
+    "productId": {
+      "$oid": "6a990e92a78af1ca4c7ceecc"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756640065"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "3586"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/023",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "3586"
+        },
+        "referenceId": {
+          "$oid": "6aba11a4901e7aec9ac74720"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4ba07b4bea61d7c32ea9"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756640065"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756640065"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "3586"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756640065"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c92"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "69de0b2388774a174b208838"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680188"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "6405"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "6405"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e764744f"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680188"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680188"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "6405"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680188"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2883e098a32bb4bd6c69"
+    },
+    "productId": {
+      "$oid": "69dde91e88774a174b206a2a"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793861763147"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "16000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/044",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "16000"
+        },
+        "referenceId": {
+          "$oid": "6aeaaf860092d979e75672d8"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28830092d979e763f7f0"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861763147"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861763147"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "16000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793861763147"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2883e098a32bb4bd6c67"
+    },
+    "productId": {
+      "$oid": "69ddf52a88774a174b20711f"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793861763113"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "2000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/044",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "2000"
+        },
+        "referenceId": {
+          "$oid": "6aeaaf860092d979e75672d8"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28830092d979e763f7e8"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861763113"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861763113"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "2000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793861763113"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06f"
+    },
+    "productId": {
+      "$oid": "6a99100ba78af1ca4c7cf28e"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611186"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "10000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "10000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b31"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611186"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611186"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "10000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611186"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4ba059f6e82584ddd088"
+    },
+    "productId": {
+      "$oid": "69de2f3588774a174b20acef"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756640075"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "2740"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/023",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "2740"
+        },
+        "referenceId": {
+          "$oid": "6aba11a4901e7aec9ac74720"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4ba07b4bea61d7c32ead"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756640075"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756640075"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "2740"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756640075"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c8e"
+    },
+    "productId": {
+      "$oid": "69de0a8a88774a174b20869b"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680153"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "13084"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "13084"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e764743f"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680153"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680153"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "13084"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680153"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd080"
+    },
+    "productId": {
+      "$oid": "6a98fbce1059f934be03d100"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611351"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "216"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "216"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b75"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611351"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611351"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "216"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611351"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07a"
+    },
+    "productId": {
+      "$oid": "6a996bcba78af1ca4c7dc00e"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611292"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "4190"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "4190"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b5d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611292"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611292"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "4190"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611292"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd068"
+    },
+    "productId": {
+      "$oid": "6a99065a1059f934be03eb78"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611117"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "23000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "23000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b15"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611117"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611117"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "23000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611117"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06b"
+    },
+    "productId": {
+      "$oid": "6a99087a1059f934be03effd"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611148"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "1000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "1000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b21"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611148"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611148"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "1000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611148"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd069"
+    },
+    "productId": {
+      "$oid": "6a99075c1059f934be03ed9e"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611127"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "224000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "224000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b19"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611127"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611127"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "224000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611127"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec4ef4e098a32bb4bd6dd1"
+    },
+    "productId": {
+      "$oid": "69ddf5af88774a174b2071ad"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793871604099"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "10000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/043",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "10000"
+        },
+        "referenceId": {
+          "$oid": "6ae9de380092d979e75617f8"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec4ef40092d979e767fd68"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793871604099"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793871604099"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "10000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793871604099"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd079"
+    },
+    "productId": {
+      "$oid": "69de19e088774a174b209b64"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611282"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "10476"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "10476"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b59"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611282"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611282"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "10476"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611282"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07c"
+    },
+    "productId": {
+      "$oid": "6a98327e1059f934be03c66d"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611312"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "235"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "235"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b65"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611312"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611312"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "235"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611312"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd077"
+    },
+    "productId": {
+      "$oid": "69de199988774a174b209aeb"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611263"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "6760"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "6760"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b51"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611263"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611263"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "6760"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611263"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd076"
+    },
+    "productId": {
+      "$oid": "69de197988774a174b209ac1"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611252"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "10403"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "10403"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b4d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611252"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611252"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "10403"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611252"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd073"
+    },
+    "productId": {
+      "$oid": "69de191288774a174b209a10"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611222"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "7200"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "7200"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b41"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611222"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611222"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "7200"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611222"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd066"
+    },
+    "productId": {
+      "$oid": "6a9905fa1059f934be03ea97"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611094"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "29000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "29000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b0d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611094"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611094"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "29000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611094"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd078"
+    },
+    "productId": {
+      "$oid": "69de19b988774a174b209b26"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611273"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "11122"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "11122"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b55"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611273"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611273"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "11122"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611273"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2883e098a32bb4bd6c6a"
+    },
+    "productId": {
+      "$oid": "69e25eee4904ef29310fb7f1"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793861763160"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "9000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/044",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "9000"
+        },
+        "referenceId": {
+          "$oid": "6aeaaf860092d979e75672d8"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28830092d979e763f7f4"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861763160"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861763160"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "9000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793861763160"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd072"
+    },
+    "productId": {
+      "$oid": "69de18e788774a174b2099d0"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611213"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "6492"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "6492"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b3d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611213"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611213"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "6492"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611213"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06e"
+    },
+    "productId": {
+      "$oid": "6a990cd6a78af1ca4c7cea24"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611178"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "1800"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "1800"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b2d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611178"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611178"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "1800"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611178"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4d9459f6e82584ddd0cc"
+    },
+    "productId": {
+      "$oid": "69de2ef188774a174b20acb4"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792757140411"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "36500"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/027",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "36500"
+        },
+        "referenceId": {
+          "$oid": "6abc9b1f23d8d5c0490fe5aa"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4d947b4bea61d7c344a0"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792757140411"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792757140411"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "36500"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792757140411"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd064"
+    },
+    "productId": {
+      "$oid": "6a99006f1059f934be03deb1"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611068"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "25000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "25000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b05"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611068"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611068"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "25000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611068"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd074"
+    },
+    "productId": {
+      "$oid": "69de193388774a174b209a5c"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611232"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "9634"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "9634"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b45"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611232"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611232"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "9634"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611232"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd067"
+    },
+    "productId": {
+      "$oid": "6a9902ad1059f934be03e45d"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611105"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "33000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "33000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b11"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611105"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611105"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "33000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611105"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c90"
+    },
+    "productId": {
+      "$oid": "69de0a4c88774a174b208611"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680171"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "13540"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "13540"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e7647447"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680171"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680171"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "13540"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680171"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07f"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "6a98fa991059f934be03cf11"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611342"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "416"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "416"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b71"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611342"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611342"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "416"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611342"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c8d"
+    },
+    "productId": {
+      "$oid": "69de0ac188774a174b208761"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680140"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "11127"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "11127"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e764743b"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680140"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680140"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "11127"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680140"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2883e098a32bb4bd6c68"
+    },
+    "productId": {
+      "$oid": "69ddf5e888774a174b2071d7"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793861763131"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "4000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/044",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "4000"
+        },
+        "referenceId": {
+          "$oid": "6aeaaf860092d979e75672d8"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28830092d979e763f7ec"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861763131"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861763131"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "4000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793861763131"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07e"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "6a982ff71059f934be03bb51"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611332"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "107"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "107"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b6d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611332"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611332"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "107"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611332"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07b"
+    },
+    "productId": {
+      "$oid": "69ddfc0f88774a174b20790b"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611302"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "660"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "660"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b61"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611302"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611302"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "660"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611302"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd071"
+    },
+    "productId": {
+      "$oid": "69de18b588774a174b209995"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611204"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "1000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "1000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b39"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611204"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611204"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "1000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611204"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c8f"
+    },
+    "productId": {
+      "$oid": "69de091c88774a174b208467"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680162"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "13750"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "13750"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e7647443"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680162"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680162"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "13750"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680162"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd082"
+    },
+    "productId": {
+      "$oid": "6a98fda51059f934be03d517"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611372"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "5"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "5"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b7d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611372"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611372"
+          }
+        }
+      },
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "120"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/024",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "120"
+        },
+        "referenceId": {
+          "$oid": "6aba39f6901e7aec9acbc825"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4bb27b4bea61d7c32fff"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756658393"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756658393"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "125"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756658393"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06d"
+    },
+    "productId": {
+      "$oid": "6a990a511059f934be03f541"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611169"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "726"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "726"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b29"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611169"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611169"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "726"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611169"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06a"
+    },
+    "productId": {
+      "$oid": "6a9907c71059f934be03ee85"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611137"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "1000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "1000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b1d"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611137"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611137"
+          }
+        }
+      },
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "30000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/031",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "30000"
+        },
+        "referenceId": {
+          "$oid": "6abcb12323d8d5c049124a69"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4da87b4bea61d7c34522"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792757160950"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792757160950"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "31000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792757160950"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd065"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "6a9902411059f934be03e359"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611084"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "244000"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "244000"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b09"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611084"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611084"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "244000"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611084"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec28d6e098a32bb4bd6c6c"
+    },
+    "productId": {
+      "$oid": "69dde2cd88774a174b2063cf"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793861846762"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "20250"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/037",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "20250"
+        },
+        "referenceId": {
+          "$oid": "6adefa1c1a3c44ff48037763"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28d60092d979e76404ae"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861846762"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861846762"
+          }
+        }
+      },
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "20250"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/039",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "20250"
+        },
+        "referenceId": {
+          "$oid": "6ae9c3330092d979e754c2cd"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec28fe0092d979e76409eb"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793861886834"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793861886834"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "40500"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793861886834"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd063"
+    },
+    "productId": {
+      "$oid": "6a9901691059f934be03e16c"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756610973"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "15700"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "15700"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b827b4bea61d7c32b01"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756610973"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756610973"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "15700"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756610973"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4e0059f6e82584ddd0d9"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "69de2fd588774a174b20ad76"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792757248910"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Nos",
+        "quantity": {
+          "$numberInt": "26800"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/026",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "26800"
+        },
+        "referenceId": {
+          "$oid": "6abbb8ab23d8d5c0490eaf1d"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4e007b4bea61d7c349af"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792757248910"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792757248910"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "26800"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792757248910"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd081"
+    },
+    "productId": {
+      "$oid": "6a98fc521059f934be03d1cd"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611361"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "216"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "216"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b79"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611361"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611361"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "216"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611361"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd07d"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "productId": {
+      "$oid": "6a98321d1059f934be03c4f3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611322"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "333"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "333"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b69"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611322"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611322"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "333"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611322"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd075"
+    },
+    "productId": {
+      "$oid": "69de195b88774a174b209a86"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611242"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "mm",
+        "quantity": {
+          "$numberInt": "4576"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "4576"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b49"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611242"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611242"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "4576"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611242"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aec2c18e098a32bb4bd6c91"
+    },
+    "productId": {
+      "$oid": "69de0b5288774a174b208895"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793862680180"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "6393"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/035",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "6393"
+        },
+        "referenceId": {
+          "$oid": "6adc7fe51a3c44ff48fb6355"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6aec2c180092d979e764744b"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1793862680180"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1793862680180"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "6393"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793862680180"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6adb4b8359f6e82584ddd06c"
+    },
+    "productId": {
+      "$oid": "6a9909cf1059f934be03f32c"
+    },
+    "userId": {
+      "$oid": "6a99216ea78af1ca4c7d1f90"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792756611159"
+      }
+    },
+    "inventory_history": [
+      {
+        "unitId": "Mtr",
+        "quantity": {
+          "$numberInt": "973"
+        },
+        "notes": "Stock added from GRN NWHT/GRN/26-27/022",
+        "type": "stock_in",
+        "adjustment": {
+          "$numberInt": "973"
+        },
+        "referenceId": {
+          "$oid": "6ab9fbd8901e7aec9ac47179"
+        },
+        "referenceType": "grn",
+        "createdBy": {
+          "$oid": "6a99216ea78af1ca4c7d1f90"
+        },
+        "_id": {
+          "$oid": "6adb4b837b4bea61d7c32b25"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1792756611159"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1792756611159"
+          }
+        }
+      }
+    ],
+    "isDeleted": false,
+    "lastGrnHistory": [],
+    "quantity": {
+      "$numberInt": "973"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1792756611159"
+      }
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  }
+]

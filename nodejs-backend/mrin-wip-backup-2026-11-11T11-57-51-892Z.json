@@ -1,0 +1,161 @@
+[
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6af4002b5cc31dbae00d478f"
+    },
+    "rowId": {
+      "$oid": "6af4002b5cc31dbae00d4790"
+    },
+    "wip": {
+      "$numberInt": "0"
+    },
+    "excessQty": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6aabd2bf901e7aec9ab5302c"
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6af4002b5cc31dbae00d478f"
+    },
+    "rowId": {
+      "$oid": "6af4002b5cc31dbae00d4791"
+    },
+    "wip": {
+      "$numberInt": "0"
+    },
+    "excessQty": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6aabd2b7901e7aec9ab52702"
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6af4002b5cc31dbae00d478f"
+    },
+    "rowId": {
+      "$oid": "6af4002b5cc31dbae00d4792"
+    },
+    "wip": {
+      "$numberInt": "0"
+    },
+    "excessQty": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6af4002b5cc31dbae00d478f"
+    },
+    "rowId": {
+      "$oid": "6af4002b5cc31dbae00d4793"
+    },
+    "wip": {
+      "$numberInt": "0"
+    },
+    "excessQty": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6aedc25d5cc31dbae0097515"
+    },
+    "rowId": {
+      "$oid": "6aedc25d5cc31dbae0097517"
+    },
+    "wip": {
+      "$numberInt": "32288"
+    },
+    "excessQty": {
+      "$numberInt": "8288"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6aabd0d4901e7aec9ab425c0"
+    },
+    "wip": {
+      "$numberInt": "8288"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6aedc25d5cc31dbae0097515"
+    },
+    "rowId": {
+      "$oid": "6aedc25d5cc31dbae0097519"
+    },
+    "wip": {
+      "$numberInt": "12500"
+    },
+    "excessQty": {
+      "$numberInt": "500"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6aabd2ec901e7aec9ab56058"
+    },
+    "wip": {
+      "$numberInt": "500"
+    }
+  },
+  {
+    "kind": "mrinRow",
+    "mrinId": {
+      "$oid": "6aedc25d5cc31dbae0097515"
+    },
+    "rowId": {
+      "$oid": "6aedc25d5cc31dbae009751a"
+    },
+    "wip": {
+      "$numberInt": "0"
+    },
+    "excessQty": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6aabcfd4901e7aec9ab38b8c"
+    },
+    "wip": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "kind": "inventory",
+    "inventoryId": {
+      "$oid": "6abcb65323d8d5c049129513"
+    },
+    "wip": {
+      "$numberInt": "2000"
+    }
+  }
+]
